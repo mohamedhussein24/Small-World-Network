@@ -27,7 +27,7 @@ To evaluate these principles in a real-world context, this project analyzes the 
 - **Clustering Coefficient**: 0.557 (signifying tightly-knit local research communities)
 
 This combination of a short average path length and high clustering coefficient confirms that real-world scientific collaboration topologies naturally exhibit small-world behavior rather than a regular or purely random structure.
-
+ 
 ---
 
 ##  Repository Structure
