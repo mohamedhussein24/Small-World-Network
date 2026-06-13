@@ -2,7 +2,7 @@
 
 A comprehensive implementation and analysis of the **Watts-Strogatz Small-World Model** and a comparison with a real-world scientific collaboration network. This project explores the mathematical properties of web topology and network science, specifically illustrating how regular lattices transition to random networks.
 
-## 🌟 Visualizing the Transition: Watts-Strogatz Rewiring
+## Visualizing the Transition: Watts-Strogatz Rewiring
 
 The animation below showcases the transition of a regular ring lattice network to a random network as the rewiring probability $p$ increases from $0.0$ to $1.0$:
 
@@ -30,19 +30,19 @@ This combination of a short average path length and high clustering coefficient 
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
-- 📓 **`small-world-networks.ipynb`**: Interactive Jupyter Notebook containing the Python implementation of the Watts-Strogatz model, calculations for path lengths/clustering coefficients, degree distribution plots, and sampled subgraphs.
-- 📄 **`web-topology-paper.docx`**: Academic paper detailing the analysis, findings, and theoretical discussions.
-- 📊 **`web-topology-presentation.pptx`**: PowerPoint presentation deck summarizing the project results.
-- 🗃️ **`data/`**:
+-  **`small-world-networks.ipynb`**: Interactive Jupyter Notebook containing the Python implementation of the Watts-Strogatz model, calculations for path lengths/clustering coefficients, degree distribution plots, and sampled subgraphs.
+-  **`web-topology-paper.docx`**: Academic paper detailing the analysis, findings, and theoretical discussions.
+- **`web-topology-presentation.pptx`**: PowerPoint presentation deck summarizing the project results.
+-  **`data/`**:
   - `CA-GrQc.txt`: Edge list representing the General Relativity collaboration network dataset.
-- 🎨 **`assets/`**:
+- **`assets/`**:
   - `ws-rewiring-animation.gif`: Generated GIF illustrating network topology change across varying rewiring probabilities.
 
 ---
 
-## 🛠️ Installation and Setup
+## Installation and Setup
 
 To run the notebook locally, follow these steps:
 
